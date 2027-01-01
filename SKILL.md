@@ -6,7 +6,7 @@ description: >-
   imagem, ícone, capa, texto, código ou proposta, e sempre que uma entrega
   nova puder ser variação da reprovada em vez de evolução de verdade.
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   language: "pt-BR"
 ---
 
@@ -43,3 +43,13 @@ Exceção: padrão já aprovado pelo usuário continua travado (congruência). E
 - Reprovaram a imagem, gerar "outra" com o mesmo prompt e adjetivos novos.
 - Chamar variação de v2, evolução ou conceito novo.
 - Perguntar "o que tu não gostou?" para fugir da auditoria própria, quando o veredito curto já é ordem de evoluir. Audite, quebre a família, entregue divergente; a escolha entre conceitos divergentes pode ir ao usuário.
+
+## O Diabo audita (v1.1.0)
+
+Antes de entregar a nova versão, o Diabo ataca a própria entrega. Sem dó e com prova:
+
+1. **Teste de semelhança 0–10.** Compare a nova versão com a reprovada eixo por eixo. Semelhança acima de 4 reprova a entrega antes do usuário ver. Declare o número.
+2. **Nome não salva variação.** Chamar de v2, evolução, conceito novo ou redesign não muda a família. Se o inventário proibido aparece na nova versão, é repetição, tenha o nome que tiver.
+3. **A pergunta do Diabo:** "o que exatamente morreu da versão reprovada?" Se a resposta for acabamento, cor ou tamanho, nada morreu — volta e quebra a família.
+4. **Deriva disfarçada de esforço.** Gerar rápido a variação parecida é preguiça com pressa: parece trabalho, entrega o mesmo. O Diabo prefere três conceitos divergentes feios a uma variação bonita do reprovado.
+5. **Prova, não promessa.** A declaração de troca cita os eixos mudados e o placar de semelhança. Sem número, sem entrega.

@@ -32,5 +32,11 @@ class AntiRepeticaoTests(unittest.TestCase):
         self.assertIn("zero entrega da mesma família", self.content)
 
 
+    def test_diabo_audita(self):
+        for trecho in ("O Diabo audita", "Teste de semelhança", "Nome não salva variação"):
+            with self.subTest(trecho=trecho):
+                self.assertIn(trecho, self.content)
+
+
 if __name__ == "__main__":
     unittest.main()
