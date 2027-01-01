@@ -1,6 +1,6 @@
 # Anti-repetição
 
-<p align="center"><img src="banner.webp" alt="Anti-repetição" width="100%"></p>
+<p align="center"><img src="banner.webp?v=2" alt="Anti-repetição" width="900"></p>
 
 Skill para agentes de IA que impede repetir o mesmo resultado após uma negativa do usuário.
 
